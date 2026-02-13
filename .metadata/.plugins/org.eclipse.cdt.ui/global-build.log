@@ -1,0 +1,24 @@
+10:17:12 **** Incremental Build of configuration Debug for project deletetask ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DUSE_HAL_DRIVER -DSTM32F446xx -DDEBUG -c -I"D:/Controllers/2026/STM32/FreeRtos/DeleteTask/deletetask/ThirdParty/FreeRtos" -I../Drivers/CMSIS/Include -I"D:/Controllers/2026/STM32/FreeRtos/DeleteTask/deletetask/ThirdParty/FreeRtos/include" -I"D:/Controllers/2026/STM32/FreeRtos/DeleteTask/deletetask/ThirdParty/FreeRtos/portable/GCC/ARM_CM4F" -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Core/Inc -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "deletetask.elf" @"objects.list"   -mcpu=cortex-m4 -T"D:\Controllers\2026\STM32\FreeRtos\DeleteTask\deletetask\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="deletetask.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: deletetask.elf
+ 
+arm-none-eabi-objdump -h -S  deletetask.elf  > "deletetask.list"
+arm-none-eabi-objcopy  -O binary  deletetask.elf  "deletetask.bin"
+arm-none-eabi-size   deletetask.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21512	     28	  78940	 100480	  18880	deletetask.elf
+Finished building: default.size.stdout
+ 
+Finished building: deletetask.bin
+ 
+Finished building: deletetask.list
+ 
+10:32:56 **** Incremental Build of configuration Debug for project deletetask ****
+make -j8 all 
+arm-none-eabi-size   deletetask.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21512	     28	  78940	 100480	  18880	deletetask.elf
+Finished building: default.size.stdout
+ 
